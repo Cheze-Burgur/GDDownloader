@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gddownloader"
+version = "1.0.0"
+description = "Download Geometry Dash levels as GMD files"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Cheze", email = "chezeburgur@gmail.com" }
+]
+dependencies = [
+  "requests>=2.32,<3"
+]
+
+[project.scripts]
+gddownloader = "downloader:main"
+
+[tool.setuptools]
+py-modules = ["downloader"]
